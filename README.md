@@ -68,3 +68,13 @@ As fotos de moda do anexo foram substituídas por **artes em CSS e pelas logos o
 
 Navegação por teclado, `skip link`, foco visível, contraste tratado para WCAG AA, títulos semânticos, `lang="pt-BR"`, Open Graph/Twitter Card, canonical, `robots.txt`, `sitemap.xml` e dados estruturados `ProfessionalService`.
 
+## Publicação no GitHub Pages
+
+- **Site:** https://jhonatanalmeida21.github.io/Codarte---Design-e-Digital/
+- **Repositório:** https://github.com/JhonatanAlmeida21/Codarte---Design-e-Digital
+- **Branch:** `main`, pasta raiz `/`.
+
+Para atualizar o site, edite os arquivos na branch `main` ou faça commit/push local. O GitHub Pages republica automaticamente em alguns minutos.
+
+Contatos já configurados: WhatsApp `45920009200` (usado apenas nos links, não exibido como texto) e e-mail `codarte.dd@gmail.com`.
+

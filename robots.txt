@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Substitua codarte.com.br pelo domínio definitivo antes de publicar.
-Sitemap: https://codarte.com.br/sitemap.xml
+Sitemap: https://jhonatanalmeida21.github.io/Codarte---Design-e-Digital/sitemap.xml

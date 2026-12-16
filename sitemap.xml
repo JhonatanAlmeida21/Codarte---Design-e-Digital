@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Substitua codarte.com.br pelo domínio definitivo antes de publicar. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://codarte.com.br/</loc>
+    <loc>https://jhonatanalmeida21.github.io/Codarte---Design-e-Digital/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
