@@ -76,5 +76,5 @@ Navegação por teclado, `skip link`, foco visível, contraste tratado para WCAG
 
 Para atualizar o site, edite os arquivos na branch `main` ou faça commit/push local. O GitHub Pages republica automaticamente em alguns minutos.
 
-Contatos já configurados: WhatsApp `45920009200` (usado apenas nos links, não exibido como texto) e e-mail `codarte.dd@gmail.com`.
+Contatos já configurados: WhatsApp mantido de forma ofuscada em `script.js` (montado em tempo de execução, sem aparecer em texto simples no HTML) e e-mail `codarte.dd@gmail.com`.
 

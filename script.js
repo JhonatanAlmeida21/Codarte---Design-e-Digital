@@ -8,7 +8,21 @@
   /* -------------------------------------------------------
      CONFIGURAÇÃO — atualizar antes de publicar
   ------------------------------------------------------- */
-  var WHATSAPP_NUMBER = '5545920009200'; // somente números, com código do país (55); não exibido na interface
+  var WHATSAPP_OBFUSCATED = 'VlpQVEtGVQIACwRTXw==';
+  var OBFUSCATION_KEY = 'codarte2026';
+
+  function decodeWhatsAppNumber(encoded) {
+    var raw = atob(encoded);
+    var decoded = '';
+    for (var i = 0; i < raw.length; i++) {
+      decoded += String.fromCharCode(
+        raw.charCodeAt(i) ^ OBFUSCATION_KEY.charCodeAt(i % OBFUSCATION_KEY.length)
+      );
+    }
+    return decoded;
+  }
+
+  var WHATSAPP_NUMBER = decodeWhatsAppNumber(WHATSAPP_OBFUSCATED);
   var CONTACT_EMAIL = 'codarte.dd@gmail.com';
   var WA_BASE = 'https://wa.me/' + WHATSAPP_NUMBER;
   var WA_DEFAULT_TEXT = 'Olá, Codarte! Quero conversar sobre um projeto.';
@@ -22,9 +36,8 @@
   }
 
   /* ---------- Sincronizar links de contato ---------- */
-  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function (link) {
-    var url = new URL(link.href, window.location.href);
-    link.href = WA_BASE + '?text=' + (url.searchParams.get('text') || WA_DEFAULT_TEXT);
+  document.querySelectorAll('a[data-wa]').forEach(function (link) {
+    link.href = WA_BASE + '?text=' + encodeURIComponent(WA_DEFAULT_TEXT);
   });
 
   var emailLink = document.getElementById('emailLink');
