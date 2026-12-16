@@ -48,15 +48,6 @@ Depois acesse `http://localhost:8000`.
 
 As fotos de moda do anexo foram substituídas por **artes em CSS e pelas logos oficiais da Codarte** — nenhum asset externo foi copiado. O tema usa Deep Blue como base, superfícies azul-escuras nos cards e textos em Cloud White/Aqua Light para manter contraste AA.
 
-## ⚠️ Ajustar antes de publicar
-
-O brandbook informa que **domínio e registro de marca ainda não foram feitos**:
-
-1. **WhatsApp e e-mail** — já configurados em `script.js`: `WHATSAPP_NUMBER` é usado apenas nos links (`wa.me`) e **não aparece como texto no site**; `CONTACT_EMAIL` é `codarte.dd@gmail.com` e aparece nos canais de contato. Se trocar, edite também os links de fallback em `index.html`.
-2. **Domínio** — troque `https://codarte.com.br/` em `index.html` (canonical, `og:url`, `og:image`, JSON-LD) e em `robots.txt` / `sitemap.xml`.
-3. **Portfólio e depoimentos** — estão como teaser “em breve”, conforme o brandbook.
-4. **Imagem de compartilhamento** — `assets/og-codarte.png` é uma base gerada; ajuste se quiser outro texto.
-
 ## Identidade aplicada
 
 - **Blue Spectrum:** Deep Blue `#09152D`, Electric Blue `#397BFF`, Digital Violet `#9C7CFF`, Aqua Light `#55D9E8`, Cloud White `#F8FAFF`.
@@ -77,6 +68,3 @@ O brandbook informa que **domínio e registro de marca ainda não foram feitos**
 
 Navegação por teclado, `skip link`, foco visível, contraste tratado para WCAG AA, títulos semânticos, `lang="pt-BR"`, Open Graph/Twitter Card, canonical, `robots.txt`, `sitemap.xml` e dados estruturados `ProfessionalService`.
 
-## Publicação
-
-Qualquer host estático serve: Netlify, Vercel, Cloudflare Pages ou GitHub Pages. Basta publicar a raiz do projeto e atualizar os itens da lista “Ajustar antes de publicar”.
